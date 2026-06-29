@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hava Durumu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Hava Durumu</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Şehir adı yazın..." autocomplete="off">
+            <button id="searchBtn">Ara</button>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+            <div class="city-name" id="cityName">--</div>
+            <div class="temp" id="temp">--°</div>
+            <div class="description" id="description">--</div>
+            <div class="icon" id="icon"></div>
+
+            <div class="details">
+                <div class="detail-item">
+                    <span class="label">Nem</span>
+                    <span class="value" id="humidity">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Rüzgar</span>
+                    <span class="value" id="wind">-- km/s</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Hissedilen</span>
+                    <span class="value" id="feelsLike">--°</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Basınç</span>
+                    <span class="value" id="pressure">-- hPa</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="error" id="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
